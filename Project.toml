@@ -1,6 +1,6 @@
 name = "ITensors"
 uuid = "9136182c-28ba-11e9-034c-db9fb085ebd5"
-version = "0.9.30"
+version = "0.9.31"
 authors = ["Matthew Fishman <mfishman@flatironinstitute.org>", "Miles Stoudenmire <mstoudenmire@flatironinstitute.org>"]
 
 [workspace]
@@ -51,7 +51,7 @@ Dictionaries = "0.4"
 DocStringExtensions = "0.9.3"
 Functors = "0.2, 0.3, 0.4, 0.5"
 HDF5 = "0.14, 0.15, 0.16, 0.17"
-IsApprox = "0.1, 1, 2"
+IsApprox = "0.1, 1, 2, 3"
 LinearAlgebra = "1.10"
 NDTensors = "0.4.17"
 Pkg = "1.10"
